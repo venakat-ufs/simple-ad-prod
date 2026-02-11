@@ -1,0 +1,16 @@
+{
+  "name": "ufs-simple-lead-capture",
+  "version": "1.0.0",
+  "description": "United Field Services simplified lead capture mini-app (no payment)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.2",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.2",
+    "zipcodes": "^8.0.0"
+  }
+}
